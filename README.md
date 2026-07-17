@@ -20,7 +20,6 @@ The **Viral Mutation Analyzer** is a full-stack web application designed to pred
 - `frontend/`: Contains the React/Vite web application.
 - `backend/`: Contains the FastAPI server, machine learning pipeline, and model loading logic.
 - `dataset/`: Contains the mutation datasets and feature engineering scripts used to train the model.
-- `Interview/` & `Interview_Prep/`: Documentation and interview preparation materials regarding the architecture, dataset, and 3D visualization aspects of the project.
 
 ## Getting Started
 
